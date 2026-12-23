@@ -88,7 +88,7 @@ jobs:
 
             core.setOutput('message', comment);
 
-      - uses: marocchino/sticky-pull-request-comment@v3
+      - uses: marocchino/sticky-pull-request-comment@v4
         if: always()
         with:
           header: "Lint Results"
@@ -172,7 +172,7 @@ jobs:
 
             core.setOutput('message', comment);
 
-      - uses: marocchino/sticky-pull-request-comment@v3
+      - uses: marocchino/sticky-pull-request-comment@v4
         id: sticky-comment
         if: always()
         with:
